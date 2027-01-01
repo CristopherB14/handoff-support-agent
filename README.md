@@ -59,4 +59,6 @@ The hardest design question was not how to answer, but when to stay quiet.
 
 This is a case study. To protect the company's data, it contains no source code, prompts, customer messages or business figures beyond the result above. I'm happy to walk through the design in a call.
 
+---
+
 **Cristopher Benítez** · [LinkedIn](https://www.linkedin.com/in/cristopher-benitez) · [GitHub](https://github.com/CristopherB14)
